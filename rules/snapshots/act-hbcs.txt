@@ -21,7 +21,7 @@ Boolean query
 Construct a search query using Boolean operators.
 For more information read Search Tips and Using Search .
 Expert query
-Construct a search query using Perceptive Search query syntax .
+Construct a search query using Enterprise Search query syntax .
 For more information read Search Tips and Using Search .
 Keyword (Current version only)
 Enter search words

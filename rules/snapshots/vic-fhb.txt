@@ -19,7 +19,7 @@ natural persons (not companies or trusts)
 at least 18 years old
 purchasing the property as their principal place of residence
 buying the property at market value.
-At least one purchaser must be an Australian citizen, New Zealand citizen, or permanent resident. For transactions before 26 November 2025, different rules applied to New Zealand citizens.
+At least one purchaser must be an Australian citizen, New Zealand citizen, or permanent resident. Before 26 November 2025, a New Zealand citizen must have held a special category visa (subclass 444) at settlement for additional duty not to apply.
 You are not eligible if you, your spouse, or your partner have already:
 received a First Home Owner Grant or a first home buyer duty exemption or concession
 owned (partly or solely) a residential home in Australia before 1 July 2000
@@ -36,6 +36,8 @@ live there for 12 continuous months within 12 months of settlement.
 If you're buying vacant land, you must move in by the earlier of:
 12 months from when the occupancy certificate is issued, or
 36 months from the settlement date.
+The residency requirements apply unless the Commissioner agrees to a variation.
+You must notify the Commissioner within 30 days after becoming aware of circumstances that may result in the residence requirement not being complied with.
 If you are a current member of the Australian Army, Navy or Air Force, the residency requirement does not apply. All purchasers must be enrolled to vote in Victorian elections. This exemption does not extend to defence force reservists or to Australian Public Service staff.
 If you meet all the eligibility criteria above, find out how to apply for the first home buyer duty exemption or concession .
 Pensioner benefits
@@ -43,7 +45,7 @@ If you are an eligible pensioner buying your first home, you may qualify for the
 The pensioner and concession cardholder duty reduction is a once-only benefit and your entitlement depends on when you signed your contract.
 Contracts signed on or after 1 July 2023 (offers the same value as the first home buyer duty exemption or concession).
 Contracts signed before 1 July 2023 (compare which benefit gives you the greater saving).
-Updated: 22 October 2026
+Updated: 20 November 2026
 Close
 Log in to online services
 We have a range of online services so you can self-service.
