@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-15T19:22:25.870Z",
+ "fetchedAt": "2026-11-22T19:22:38.181Z",
  "source": "https://api.cdr.gov.au/cdr-register/v1/banking/data-holders/brands/summary",
  "lenders": [
   {
@@ -237,59 +237,6 @@
    "source": "https://api.anz"
   },
   {
-   "brand": "ANZ Plus",
-   "kind": "Online lender",
-   "products": 1,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.75,
-      "comparison": 6.75
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.75,
-      "comparison": 6.75
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.75,
-      "comparison": 6.75
-     }
-    ],
-    "maxLvr": 80
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 7.05,
-      "comparison": 7.05
-     },
-     {
-      "maxLvr": 70,
-      "rate": 7.05,
-      "comparison": 7.05
-     },
-     {
-      "maxLvr": 80,
-      "rate": 7.05,
-      "comparison": 7.05
-     }
-    ],
-    "maxLvr": 80
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": true,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://cdr.apix.anz"
-  },
-  {
    "brand": "Arab Bank Australia Limited",
    "kind": "Specialist",
    "products": 10,
@@ -297,33 +244,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      },
      {
       "maxLvr": 70,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      },
      {
       "maxLvr": 80,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      },
      {
       "maxLvr": 85,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      },
      {
       "maxLvr": 90,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      },
      {
       "maxLvr": 95,
-      "rate": 9.54,
-      "comparison": 9.67
+      "rate": 9.79,
+      "comparison": 9.92
      }
     ],
     "maxLvr": null
@@ -332,33 +279,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      },
      {
       "maxLvr": 70,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      },
      {
       "maxLvr": 80,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      },
      {
       "maxLvr": 85,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      },
      {
       "maxLvr": 90,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      },
      {
       "maxLvr": 95,
-      "rate": 9.79,
-      "comparison": 9.92
+      "rate": 10.04,
+      "comparison": 10.17
      }
     ],
     "maxLvr": null
@@ -448,33 +395,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.27
+      "rate": 6.49,
+      "comparison": 6.52
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.27
+      "rate": 6.49,
+      "comparison": 6.52
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.59,
+      "comparison": 6.62
      },
      {
       "maxLvr": 85,
-      "rate": 6.64,
-      "comparison": 6.67
+      "rate": 6.69,
+      "comparison": 6.72
      },
      {
       "maxLvr": 90,
-      "rate": 6.64,
-      "comparison": 6.67
+      "rate": 6.69,
+      "comparison": 6.72
      },
      {
       "maxLvr": 95,
-      "rate": 6.89,
-      "comparison": 6.92
+      "rate": 6.79,
+      "comparison": 6.82
      }
     ],
     "maxLvr": 95
@@ -483,33 +430,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.69,
+      "comparison": 6.72
      },
      {
       "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.69,
+      "comparison": 6.72
      },
      {
       "maxLvr": 80,
-      "rate": 6.64,
-      "comparison": 6.67
+      "rate": 6.84,
+      "comparison": 6.87
      },
      {
       "maxLvr": 85,
-      "rate": 6.84,
-      "comparison": 6.87
+      "rate": 6.89,
+      "comparison": 6.92
      },
      {
       "maxLvr": 90,
-      "rate": 6.84,
-      "comparison": 6.87
+      "rate": 6.89,
+      "comparison": 6.92
      },
      {
       "maxLvr": 95,
-      "rate": 6.84,
-      "comparison": 6.87
+      "rate": 6.89,
+      "comparison": 6.92
      }
     ],
     "maxLvr": 95
@@ -682,33 +629,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.13,
-      "comparison": 6.46
+      "rate": 6.38,
+      "comparison": 6.7
      },
      {
       "maxLvr": 70,
-      "rate": 6.13,
-      "comparison": 6.46
+      "rate": 6.38,
+      "comparison": 6.7
      },
      {
       "maxLvr": 80,
-      "rate": 6.13,
-      "comparison": 6.46
+      "rate": 6.38,
+      "comparison": 6.7
      },
      {
       "maxLvr": 85,
-      "rate": 6.13,
-      "comparison": 6.46
+      "rate": 6.38,
+      "comparison": 6.7
      },
      {
       "maxLvr": 90,
-      "rate": 6.13,
-      "comparison": 6.46
+      "rate": 6.38,
+      "comparison": 6.7
      },
      {
       "maxLvr": 95,
-      "rate": 6.9,
-      "comparison": 6.9
+      "rate": 7.15,
+      "comparison": 7.15
      }
     ],
     "maxLvr": 95
@@ -717,28 +664,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.59
+      "rate": 6.54,
+      "comparison": 6.83
      },
      {
       "maxLvr": 70,
-      "rate": 6.29,
-      "comparison": 6.59
+      "rate": 6.54,
+      "comparison": 6.83
      },
      {
       "maxLvr": 80,
-      "rate": 6.29,
-      "comparison": 6.59
+      "rate": 6.54,
+      "comparison": 6.83
      },
      {
       "maxLvr": 85,
-      "rate": 6.29,
-      "comparison": 6.59
+      "rate": 6.54,
+      "comparison": 6.83
      },
      {
       "maxLvr": 90,
-      "rate": 6.29,
-      "comparison": 6.59
+      "rate": 6.54,
+      "comparison": 6.83
      }
     ],
     "maxLvr": 95
@@ -838,28 +785,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.18,
-      "comparison": 6.38
+      "rate": 6.43,
+      "comparison": 6.63
      },
      {
       "maxLvr": 70,
-      "rate": 6.18,
-      "comparison": 6.38
+      "rate": 6.43,
+      "comparison": 6.63
      },
      {
       "maxLvr": 80,
-      "rate": 6.18,
-      "comparison": 6.38
+      "rate": 6.43,
+      "comparison": 6.63
      },
      {
       "maxLvr": 85,
-      "rate": 6.18,
-      "comparison": 6.38
+      "rate": 6.43,
+      "comparison": 6.63
      },
      {
       "maxLvr": 90,
-      "rate": 6.18,
-      "comparison": 6.38
+      "rate": 6.43,
+      "comparison": 6.63
      }
     ],
     "maxLvr": 90
@@ -868,28 +815,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.38,
-      "comparison": 6.58
+      "rate": 6.63,
+      "comparison": 6.83
      },
      {
       "maxLvr": 70,
-      "rate": 6.38,
-      "comparison": 6.58
+      "rate": 6.63,
+      "comparison": 6.83
      },
      {
       "maxLvr": 80,
-      "rate": 6.38,
-      "comparison": 6.58
+      "rate": 6.63,
+      "comparison": 6.83
      },
      {
       "maxLvr": 85,
-      "rate": 6.38,
-      "comparison": 6.58
+      "rate": 6.63,
+      "comparison": 6.83
      },
      {
       "maxLvr": 90,
-      "rate": 6.38,
-      "comparison": 6.58
+      "rate": 6.63,
+      "comparison": 6.83
      }
     ],
     "maxLvr": 90
@@ -1072,33 +1019,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.28
+      "rate": 6.49,
+      "comparison": 6.53
      },
      {
       "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.48
+      "rate": 6.69,
+      "comparison": 6.73
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.48
+      "rate": 6.69,
+      "comparison": 6.73
      },
      {
       "maxLvr": 85,
-      "rate": 6.69,
-      "comparison": 6.73
+      "rate": 6.94,
+      "comparison": 6.98
      },
      {
       "maxLvr": 90,
-      "rate": 6.69,
-      "comparison": 6.73
+      "rate": 6.94,
+      "comparison": 6.98
      },
      {
       "maxLvr": 95,
-      "rate": 6.84,
-      "comparison": 6.98
+      "rate": 7.49,
+      "comparison": 7.53
      }
     ],
     "maxLvr": 95
@@ -1107,18 +1054,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.58
+      "rate": 6.79,
+      "comparison": 6.83
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.58
+      "rate": 6.79,
+      "comparison": 6.83
      },
      {
       "maxLvr": 80,
-      "rate": 6.54,
-      "comparison": 6.58
+      "rate": 6.79,
+      "comparison": 6.83
      }
     ],
     "maxLvr": 80
@@ -1140,48 +1087,13 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.24
+      "rate": 6.49,
+      "comparison": 6.51
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.24
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.24,
-      "comparison": 6.24
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.24,
-      "comparison": 6.24
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.24,
-      "comparison": 6.24
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.39,
-      "comparison": 7.46
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.44,
-      "comparison": 6.46
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.46
+      "rate": 6.49,
+      "comparison": 6.51
      },
      {
       "maxLvr": 80,
@@ -1190,18 +1102,53 @@
      },
      {
       "maxLvr": 85,
-      "rate": 6.89,
-      "comparison": 6.96
+      "rate": 6.84,
+      "comparison": 6.89
      },
      {
       "maxLvr": 90,
-      "rate": 6.89,
-      "comparison": 6.96
+      "rate": 6.84,
+      "comparison": 6.89
      },
      {
       "maxLvr": 95,
       "rate": 7.64,
-      "comparison": 7.74
+      "comparison": 7.71
+     }
+    ],
+    "maxLvr": 95
+   },
+   "investment": {
+    "tiers": [
+     {
+      "maxLvr": 60,
+      "rate": 6.69,
+      "comparison": 6.71
+     },
+     {
+      "maxLvr": 70,
+      "rate": 6.69,
+      "comparison": 6.71
+     },
+     {
+      "maxLvr": 80,
+      "rate": 6.74,
+      "comparison": 6.77
+     },
+     {
+      "maxLvr": 85,
+      "rate": 7.14,
+      "comparison": 7.21
+     },
+     {
+      "maxLvr": 90,
+      "rate": 7.14,
+      "comparison": 7.21
+     },
+     {
+      "maxLvr": 95,
+      "rate": 7.89,
+      "comparison": 7.99
      }
     ],
     "maxLvr": 95
@@ -1306,33 +1253,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      },
      {
       "maxLvr": 70,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      },
      {
       "maxLvr": 80,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      },
      {
       "maxLvr": 85,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      },
      {
       "maxLvr": 90,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      },
      {
       "maxLvr": 95,
-      "rate": 6.18,
-      "comparison": 6.18
+      "rate": 6.43,
+      "comparison": 6.43
      }
     ],
     "maxLvr": null
@@ -1341,33 +1288,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 70,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 80,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 85,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 90,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 95,
-      "rate": 6.38,
-      "comparison": 6.38
+      "rate": 6.63,
+      "comparison": 6.63
      }
     ],
     "maxLvr": null
@@ -1389,18 +1336,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      },
      {
       "maxLvr": 80,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      }
     ],
     "maxLvr": 80
@@ -1409,18 +1356,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.54
+      "rate": 6.74,
+      "comparison": 6.79
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.54
+      "rate": 6.74,
+      "comparison": 6.79
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.54
+      "rate": 6.74,
+      "comparison": 6.79
      }
     ],
     "maxLvr": 80
@@ -1613,13 +1560,13 @@
      },
      {
       "maxLvr": 85,
-      "rate": 6.49,
-      "comparison": 6.67
+      "rate": 6.68,
+      "comparison": 6.9
      },
      {
       "maxLvr": 90,
-      "rate": 6.49,
-      "comparison": 6.67
+      "rate": 6.68,
+      "comparison": 6.9
      },
      {
       "maxLvr": 95,
@@ -1633,28 +1580,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.44,
-      "comparison": 6.62
+      "rate": 6.59,
+      "comparison": 6.74
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.67
+      "rate": 6.59,
+      "comparison": 6.74
      },
      {
       "maxLvr": 80,
-      "rate": 6.53,
-      "comparison": 6.71
+      "rate": 6.59,
+      "comparison": 6.74
      },
      {
       "maxLvr": 85,
-      "rate": 6.63,
-      "comparison": 6.81
+      "rate": 6.88,
+      "comparison": 7.06
      },
      {
       "maxLvr": 90,
-      "rate": 6.63,
-      "comparison": 6.81
+      "rate": 6.88,
+      "comparison": 7.06
      }
     ],
     "maxLvr": 95
@@ -1671,33 +1618,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.69
+      "rate": 6.59,
+      "comparison": 6.94
      },
      {
       "maxLvr": 70,
-      "rate": 6.34,
-      "comparison": 6.69
+      "rate": 6.59,
+      "comparison": 6.94
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.69
+      "rate": 6.59,
+      "comparison": 6.94
      },
      {
       "maxLvr": 85,
-      "rate": 6.34,
-      "comparison": 6.69
+      "rate": 6.59,
+      "comparison": 6.94
      },
      {
       "maxLvr": 90,
-      "rate": 6.34,
-      "comparison": 6.69
+      "rate": 6.59,
+      "comparison": 6.94
      },
      {
       "maxLvr": 95,
-      "rate": 6.39,
-      "comparison": 6.74
+      "rate": 6.64,
+      "comparison": 6.99
      }
     ],
     "maxLvr": 95
@@ -1706,28 +1653,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.84
+      "rate": 6.74,
+      "comparison": 7.09
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.84
+      "rate": 6.74,
+      "comparison": 7.09
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.84
+      "rate": 6.74,
+      "comparison": 7.09
      },
      {
       "maxLvr": 85,
-      "rate": 6.49,
-      "comparison": 6.84
+      "rate": 6.74,
+      "comparison": 7.09
      },
      {
       "maxLvr": 90,
-      "rate": 6.49,
-      "comparison": 6.84
+      "rate": 6.74,
+      "comparison": 7.09
      }
     ],
     "maxLvr": 95
@@ -2203,33 +2150,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 70,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 80,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 85,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 90,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 95,
-      "rate": 6.14,
-      "comparison": 6.14
+      "rate": 6.39,
+      "comparison": 6.39
      }
     ],
     "maxLvr": 95
@@ -2238,33 +2185,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.39,
-      "comparison": 6.55
+      "rate": 6.64,
+      "comparison": 6.8
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.65
+      "rate": 6.74,
+      "comparison": 6.9
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.65
+      "rate": 6.74,
+      "comparison": 6.9
      },
      {
       "maxLvr": 85,
-      "rate": 6.94,
-      "comparison": 7.1
+      "rate": 7.19,
+      "comparison": 7.35
      },
      {
       "maxLvr": 90,
-      "rate": 6.94,
-      "comparison": 7.1
+      "rate": 7.19,
+      "comparison": 7.35
      },
      {
       "maxLvr": 95,
-      "rate": 6.94,
-      "comparison": 7.1
+      "rate": 7.19,
+      "comparison": 7.35
      }
     ],
     "maxLvr": 95
@@ -2520,7 +2467,7 @@
   {
    "brand": "Credit Union SA",
    "kind": "Customer-owned",
-   "products": 26,
+   "products": 25,
    "owner": {
     "tiers": [
      {
@@ -2686,33 +2633,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 85,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 90,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 95,
-      "rate": 6.44,
-      "comparison": 6.44
+      "rate": 6.69,
+      "comparison": 6.69
      }
     ],
     "maxLvr": 95
@@ -2721,33 +2668,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 70,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 80,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 85,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 90,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 95,
-      "rate": 6.59,
-      "comparison": 6.59
+      "rate": 6.84,
+      "comparison": 6.84
      }
     ],
     "maxLvr": 95
@@ -2764,33 +2711,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      },
      {
       "maxLvr": 80,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      },
      {
       "maxLvr": 85,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      },
      {
       "maxLvr": 90,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      },
      {
       "maxLvr": 95,
-      "rate": 6.54,
-      "comparison": 6.93
+      "rate": 6.6,
+      "comparison": 7.09
      }
     ],
     "maxLvr": null
@@ -2799,33 +2746,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      },
      {
       "maxLvr": 70,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      },
      {
       "maxLvr": 80,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      },
      {
       "maxLvr": 85,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      },
      {
       "maxLvr": 90,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      },
      {
       "maxLvr": 95,
-      "rate": 6.9,
-      "comparison": 6.99
+      "rate": 7.05,
+      "comparison": 7.14
      }
     ],
     "maxLvr": null
@@ -2847,18 +2794,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      },
      {
       "maxLvr": 70,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      },
      {
       "maxLvr": 80,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      }
     ],
     "maxLvr": 80
@@ -2867,18 +2814,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      },
      {
       "maxLvr": 70,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      },
      {
       "maxLvr": 80,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      }
     ],
     "maxLvr": 80
@@ -3066,33 +3013,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 5.99,
-      "comparison": 5.99
+      "rate": 6.49,
+      "comparison": 6.49
      },
      {
       "maxLvr": 70,
-      "rate": 6.09,
-      "comparison": 6.09
+      "rate": 6.59,
+      "comparison": 6.59
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 85,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 90,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.69,
+      "comparison": 6.69
      },
      {
       "maxLvr": 95,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.69,
+      "comparison": 6.69
      }
     ],
     "maxLvr": 95
@@ -3101,33 +3048,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.27
+      "rate": 6.74,
+      "comparison": 6.77
      },
      {
       "maxLvr": 70,
-      "rate": 6.34,
-      "comparison": 6.37
+      "rate": 6.84,
+      "comparison": 6.87
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.94,
+      "comparison": 6.97
      },
      {
       "maxLvr": 85,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.94,
+      "comparison": 6.97
      },
      {
       "maxLvr": 90,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.94,
+      "comparison": 6.97
      },
      {
       "maxLvr": 95,
-      "rate": 6.44,
-      "comparison": 6.47
+      "rate": 6.94,
+      "comparison": 6.97
      }
     ],
     "maxLvr": 95
@@ -3149,33 +3096,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.44,
+      "comparison": 6.44
      },
      {
       "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.44,
+      "comparison": 6.44
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.19
+      "rate": 6.44,
+      "comparison": 6.44
      },
      {
       "maxLvr": 85,
-      "rate": 6.24,
-      "comparison": 6.52
+      "rate": 6.49,
+      "comparison": 6.77
      },
      {
       "maxLvr": 90,
-      "rate": 6.24,
-      "comparison": 6.52
+      "rate": 6.49,
+      "comparison": 6.77
      },
      {
       "maxLvr": 95,
-      "rate": 6.24,
-      "comparison": 6.52
+      "rate": 6.49,
+      "comparison": 6.77
      }
     ],
     "maxLvr": 95
@@ -3184,28 +3131,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.64,
-      "comparison": 6.66
+      "rate": 6.89,
+      "comparison": 6.91
      },
      {
       "maxLvr": 70,
-      "rate": 6.64,
-      "comparison": 6.66
+      "rate": 6.89,
+      "comparison": 6.91
      },
      {
       "maxLvr": 80,
-      "rate": 6.64,
-      "comparison": 6.66
+      "rate": 6.89,
+      "comparison": 6.91
      },
      {
       "maxLvr": 85,
-      "rate": 6.64,
-      "comparison": 6.66
+      "rate": 6.89,
+      "comparison": 6.91
      },
      {
       "maxLvr": 90,
-      "rate": 6.64,
-      "comparison": 6.66
+      "rate": 6.89,
+      "comparison": 6.91
      }
     ],
     "maxLvr": 95
@@ -3217,38 +3164,38 @@
   {
    "brand": "gmcu",
    "kind": "Customer-owned",
-   "products": 4,
+   "products": 6,
    "owner": {
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.09,
-      "comparison": 6.25
+      "rate": 6.39,
+      "comparison": 6.45
      },
      {
       "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.35
+      "rate": 6.49,
+      "comparison": 6.55
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.35
+      "rate": 6.49,
+      "comparison": 6.55
      },
      {
       "maxLvr": 85,
-      "rate": 6.59,
-      "comparison": 6.75
+      "rate": 6.89,
+      "comparison": 6.95
      },
      {
       "maxLvr": 90,
-      "rate": 6.59,
-      "comparison": 6.75
+      "rate": 6.89,
+      "comparison": 6.95
      },
      {
       "maxLvr": 95,
-      "rate": 6.59,
-      "comparison": 6.75
+      "rate": 6.89,
+      "comparison": 6.95
      }
     ],
     "maxLvr": 95
@@ -3257,33 +3204,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.45
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 70,
-      "rate": 6.39,
-      "comparison": 6.55
+      "rate": 6.69,
+      "comparison": 6.75
      },
      {
       "maxLvr": 80,
-      "rate": 6.39,
-      "comparison": 6.55
+      "rate": 6.69,
+      "comparison": 6.75
      },
      {
       "maxLvr": 85,
-      "rate": 6.79,
-      "comparison": 6.95
+      "rate": 7.09,
+      "comparison": 7.15
      },
      {
       "maxLvr": 90,
-      "rate": 6.79,
-      "comparison": 6.95
+      "rate": 7.09,
+      "comparison": 7.15
      },
      {
       "maxLvr": 95,
-      "rate": 6.79,
-      "comparison": 6.95
+      "rate": 7.09,
+      "comparison": 7.15
      }
     ],
     "maxLvr": 95
@@ -3538,28 +3485,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 5.99,
-      "comparison": 6
+      "rate": 6.24,
+      "comparison": 6.25
      },
      {
       "maxLvr": 70,
-      "rate": 5.99,
-      "comparison": 6
+      "rate": 6.24,
+      "comparison": 6.25
      },
      {
       "maxLvr": 80,
-      "rate": 6.14,
-      "comparison": 6.15
+      "rate": 6.39,
+      "comparison": 6.4
      },
      {
       "maxLvr": 85,
-      "rate": 6.14,
-      "comparison": 6.15
+      "rate": 6.39,
+      "comparison": 6.4
      },
      {
       "maxLvr": 90,
-      "rate": 6.14,
-      "comparison": 6.15
+      "rate": 6.39,
+      "comparison": 6.4
      }
     ],
     "maxLvr": 95
@@ -3568,28 +3515,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 80,
-      "rate": 6.39,
-      "comparison": 6.4
+      "rate": 6.64,
+      "comparison": 6.65
      },
      {
       "maxLvr": 85,
-      "rate": 6.39,
-      "comparison": 6.4
+      "rate": 6.64,
+      "comparison": 6.65
      },
      {
       "maxLvr": 90,
-      "rate": 6.39,
-      "comparison": 6.4
+      "rate": 6.64,
+      "comparison": 6.65
      }
     ],
     "maxLvr": 95
@@ -3606,33 +3553,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 80,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 85,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 90,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 95,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      }
     ],
     "maxLvr": 95
@@ -3641,28 +3588,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.39,
-      "comparison": 6.4
+      "rate": 6.64,
+      "comparison": 6.65
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.5
+      "rate": 6.74,
+      "comparison": 6.75
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.5
+      "rate": 6.74,
+      "comparison": 6.75
      },
      {
       "maxLvr": 85,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 90,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      }
     ],
     "maxLvr": 95
@@ -3981,33 +3928,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.54
+      "rate": 6.54,
+      "comparison": 6.57
      },
      {
       "maxLvr": 70,
-      "rate": 6.29,
-      "comparison": 6.54
+      "rate": 6.54,
+      "comparison": 6.57
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.59
+      "rate": 6.59,
+      "comparison": 6.62
      },
      {
       "maxLvr": 85,
-      "rate": 6.54,
-      "comparison": 6.79
+      "rate": 6.79,
+      "comparison": 6.82
      },
      {
       "maxLvr": 90,
-      "rate": 6.54,
-      "comparison": 6.79
+      "rate": 6.79,
+      "comparison": 6.82
      },
      {
       "maxLvr": 95,
-      "rate": 7.34,
-      "comparison": 7.58
+      "rate": 7.59,
+      "comparison": 7.62
      }
     ],
     "maxLvr": 95
@@ -4016,28 +3963,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.39,
-      "comparison": 6.64
+      "rate": 6.64,
+      "comparison": 6.67
      },
      {
       "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.69
+      "rate": 6.69,
+      "comparison": 6.72
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.74
+      "rate": 6.74,
+      "comparison": 6.77
      },
      {
       "maxLvr": 85,
-      "rate": 7.35,
-      "comparison": 7.59
+      "rate": 7.6,
+      "comparison": 7.63
      },
      {
       "maxLvr": 90,
-      "rate": 7.35,
-      "comparison": 7.59
+      "rate": 7.6,
+      "comparison": 7.63
      }
     ],
     "maxLvr": 95
@@ -4059,33 +4006,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 70,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 80,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 85,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 90,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 95,
-      "rate": 6.04,
-      "comparison": 6.04
+      "rate": 6.29,
+      "comparison": 6.29
      }
     ],
     "maxLvr": 95
@@ -4094,33 +4041,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      },
      {
       "maxLvr": 70,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      },
      {
       "maxLvr": 80,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      },
      {
       "maxLvr": 85,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      },
      {
       "maxLvr": 90,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      },
      {
       "maxLvr": 95,
-      "rate": 6.39,
-      "comparison": 6.75
+      "rate": 6.64,
+      "comparison": 7
      }
     ],
     "maxLvr": 95
@@ -4142,33 +4089,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.51
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.51
-     },
-     {
-      "maxLvr": 80,
       "rate": 6.54,
       "comparison": 6.56
      },
      {
+      "maxLvr": 70,
+      "rate": 6.54,
+      "comparison": 6.56
+     },
+     {
+      "maxLvr": 80,
+      "rate": 6.59,
+      "comparison": 6.61
+     },
+     {
       "maxLvr": 85,
-      "rate": 6.84,
-      "comparison": 6.86
+      "rate": 6.74,
+      "comparison": 6.76
      },
      {
       "maxLvr": 90,
-      "rate": 6.84,
-      "comparison": 6.86
+      "rate": 6.74,
+      "comparison": 6.76
      },
      {
       "maxLvr": 95,
-      "rate": 7.54,
-      "comparison": 7.56
+      "rate": 7.19,
+      "comparison": 7.21
      }
     ],
     "maxLvr": 95
@@ -4177,33 +4124,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.68,
-      "comparison": 6.7
+      "rate": 6.73,
+      "comparison": 6.75
      },
      {
       "maxLvr": 70,
-      "rate": 6.68,
-      "comparison": 6.7
+      "rate": 6.73,
+      "comparison": 6.75
      },
      {
       "maxLvr": 80,
-      "rate": 6.74,
-      "comparison": 6.76
+      "rate": 6.79,
+      "comparison": 6.81
      },
      {
       "maxLvr": 85,
-      "rate": 7.09,
-      "comparison": 7.11
+      "rate": 6.99,
+      "comparison": 7.01
      },
      {
       "maxLvr": 90,
-      "rate": 7.09,
-      "comparison": 7.11
+      "rate": 6.99,
+      "comparison": 7.01
      },
      {
       "maxLvr": 95,
-      "rate": 8.19,
-      "comparison": 8.21
+      "rate": 7.44,
+      "comparison": 7.46
      }
     ],
     "maxLvr": 95
@@ -4547,28 +4494,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      },
      {
       "maxLvr": 70,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      },
      {
       "maxLvr": 80,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      },
      {
       "maxLvr": 85,
-      "rate": 6.69,
-      "comparison": 7.03
+      "rate": 6.94,
+      "comparison": 7.28
      },
      {
       "maxLvr": 90,
-      "rate": 6.69,
-      "comparison": 7.03
+      "rate": 6.94,
+      "comparison": 7.28
      }
     ],
     "maxLvr": 95
@@ -4577,18 +4524,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      },
      {
       "maxLvr": 70,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      },
      {
       "maxLvr": 80,
-      "rate": 5.94,
-      "comparison": 5.98
+      "rate": 6.19,
+      "comparison": 6.23
      }
     ],
     "maxLvr": 95
@@ -4683,30 +4630,30 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29,
-      "comparison": 6.34
+      "rate": 6.54,
+      "comparison": 6.59
      },
      {
       "maxLvr": 70,
-      "rate": 6.39,
-      "comparison": 6.44
+      "rate": 6.64,
+      "comparison": 6.69
      },
      {
       "maxLvr": 80,
-      "rate": 6.39,
-      "comparison": 6.44
+      "rate": 6.64,
+      "comparison": 6.69
      },
      {
       "maxLvr": 85,
-      "rate": 6.54
+      "rate": 6.79
      },
      {
       "maxLvr": 90,
-      "rate": 6.54
+      "rate": 6.79
      },
      {
       "maxLvr": 95,
-      "rate": 6.54
+      "rate": 6.79
      }
     ],
     "maxLvr": 95
@@ -4715,28 +4662,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.79,
-      "comparison": 6.84
+      "rate": 7.04,
+      "comparison": 7.09
      },
      {
       "maxLvr": 70,
-      "rate": 6.79
+      "rate": 7.04
      },
      {
       "maxLvr": 80,
-      "rate": 6.79
+      "rate": 7.04
      },
      {
       "maxLvr": 85,
-      "rate": 6.79
+      "rate": 7.04
      },
      {
       "maxLvr": 90,
-      "rate": 6.79
+      "rate": 7.04
      },
      {
       "maxLvr": 95,
-      "rate": 6.79
+      "rate": 7.04
      }
     ],
     "maxLvr": 95
@@ -5055,33 +5002,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.26
+      "rate": 6.49,
+      "comparison": 6.51
      },
      {
       "maxLvr": 70,
-      "rate": 6.29,
-      "comparison": 6.31
+      "rate": 6.54,
+      "comparison": 6.56
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.36
+      "rate": 6.59,
+      "comparison": 6.61
      },
      {
       "maxLvr": 85,
-      "rate": 6.34,
-      "comparison": 6.36
+      "rate": 6.59,
+      "comparison": 6.61
      },
      {
       "maxLvr": 90,
-      "rate": 6.34,
-      "comparison": 6.36
+      "rate": 6.59,
+      "comparison": 6.61
      },
      {
       "maxLvr": 95,
-      "rate": 6.34,
-      "comparison": 6.36
+      "rate": 6.59,
+      "comparison": 6.61
      }
     ],
     "maxLvr": 95
@@ -5107,28 +5054,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.38,
-      "comparison": 6.56
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 70,
-      "rate": 6.38,
-      "comparison": 6.56
+      "rate": 6.63,
+      "comparison": 6.63
      },
      {
       "maxLvr": 80,
-      "rate": 6.39,
-      "comparison": 6.39
+      "rate": 6.64,
+      "comparison": 6.64
      },
      {
       "maxLvr": 85,
-      "rate": 6.64,
-      "comparison": 6.82
+      "rate": 6.89,
+      "comparison": 7.07
      },
      {
       "maxLvr": 90,
-      "rate": 6.64,
-      "comparison": 6.82
+      "rate": 6.89,
+      "comparison": 7.07
      }
     ],
     "maxLvr": 90
@@ -5137,28 +5084,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.72
+      "rate": 6.79,
+      "comparison": 6.97
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.72
+      "rate": 6.79,
+      "comparison": 6.97
      },
      {
       "maxLvr": 80,
-      "rate": 6.59,
-      "comparison": 6.77
+      "rate": 6.84,
+      "comparison": 6.84
      },
      {
       "maxLvr": 85,
-      "rate": 6.94,
-      "comparison": 7.12
+      "rate": 7.19,
+      "comparison": 7.37
      },
      {
       "maxLvr": 90,
-      "rate": 6.94,
-      "comparison": 7.12
+      "rate": 7.19,
+      "comparison": 7.37
      }
     ],
     "maxLvr": 90
@@ -5180,33 +5127,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 80,
-      "rate": 6.24,
-      "comparison": 6.25
+      "rate": 6.49,
+      "comparison": 6.5
      },
      {
       "maxLvr": 85,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      },
      {
       "maxLvr": 90,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      },
      {
       "maxLvr": 95,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      }
     ],
     "maxLvr": 95
@@ -5215,33 +5162,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      },
      {
       "maxLvr": 70,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.45
+      "rate": 6.69,
+      "comparison": 6.7
      },
      {
       "maxLvr": 85,
-      "rate": 6.64,
-      "comparison": 6.65
+      "rate": 6.89,
+      "comparison": 6.9
      },
      {
       "maxLvr": 90,
-      "rate": 6.64,
-      "comparison": 6.65
+      "rate": 6.89,
+      "comparison": 6.9
      },
      {
       "maxLvr": 95,
-      "rate": 6.64,
-      "comparison": 6.65
+      "rate": 6.89,
+      "comparison": 6.9
      }
     ],
     "maxLvr": 95
@@ -5256,7 +5203,85 @@
    "source": "https://public.cdr-api.queenslandcountry.bank"
   },
   {
-   "brand": "RACQ Bank",
+   "brand": "Regional Australia Bank",
+   "kind": "Customer-owned",
+   "products": 4,
+   "owner": {
+    "tiers": [
+     {
+      "maxLvr": 60,
+      "rate": 6.39,
+      "comparison": 6.42
+     },
+     {
+      "maxLvr": 70,
+      "rate": 6.44,
+      "comparison": 6.47
+     },
+     {
+      "maxLvr": 80,
+      "rate": 6.54,
+      "comparison": 6.57
+     },
+     {
+      "maxLvr": 85,
+      "rate": 7.02,
+      "comparison": 7.05
+     },
+     {
+      "maxLvr": 90,
+      "rate": 7.02,
+      "comparison": 7.05
+     },
+     {
+      "maxLvr": 95,
+      "rate": 7.44,
+      "comparison": 7.47
+     }
+    ],
+    "maxLvr": 95
+   },
+   "investment": {
+    "tiers": [
+     {
+      "maxLvr": 60,
+      "rate": 6.59,
+      "comparison": 6.62
+     },
+     {
+      "maxLvr": 70,
+      "rate": 6.64,
+      "comparison": 6.67
+     },
+     {
+      "maxLvr": 80,
+      "rate": 6.74,
+      "comparison": 6.77
+     },
+     {
+      "maxLvr": 85,
+      "rate": 7.33,
+      "comparison": 7.36
+     },
+     {
+      "maxLvr": 90,
+      "rate": 7.33,
+      "comparison": 7.36
+     }
+    ],
+    "maxLvr": 95
+   },
+   "residency": {
+    "citizen": true,
+    "permanent_resident": true,
+    "nz_citizen": false,
+    "temporary_visa": false
+   },
+   "minAge": 18,
+   "source": "https://public-data.cdr.regaustbank.io"
+  },
+  {
+   "brand": "Royal Automobile Club of Queensland (RACQ)",
    "kind": "Customer-owned",
    "products": 18,
    "owner": {
@@ -5337,84 +5362,6 @@
    },
    "minAge": 18,
    "source": "https://cdrbank.racq.com.au"
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "kind": "Customer-owned",
-   "products": 4,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.14,
-      "comparison": 6.17
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.22
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.29,
-      "comparison": 6.32
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.77,
-      "comparison": 6.8
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.77,
-      "comparison": 6.8
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.19,
-      "comparison": 7.22
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.37
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.39,
-      "comparison": 6.42
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.52
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.08,
-      "comparison": 7.11
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.08,
-      "comparison": 7.11
-     }
-    ],
-    "maxLvr": 95
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": false,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://public-data.cdr.regaustbank.io"
   },
   {
    "brand": "Southern Cross Credit Union",
@@ -5590,33 +5537,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      },
      {
       "maxLvr": 70,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      },
      {
       "maxLvr": 80,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      },
      {
       "maxLvr": 85,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      },
      {
       "maxLvr": 90,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      },
      {
       "maxLvr": 95,
-      "rate": 6.09,
-      "comparison": 6.15
+      "rate": 6.34,
+      "comparison": 6.4
      }
     ],
     "maxLvr": null
@@ -5625,33 +5572,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 70,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 85,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 90,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      },
      {
       "maxLvr": 95,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.59,
+      "comparison": 6.65
      }
     ],
     "maxLvr": null
@@ -5827,33 +5774,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      },
      {
       "maxLvr": 70,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      },
      {
       "maxLvr": 80,
-      "rate": 6.24,
-      "comparison": 6.29
+      "rate": 6.49,
+      "comparison": 6.54
      },
      {
       "maxLvr": 85,
-      "rate": 6.64,
-      "comparison": 6.69
+      "rate": 6.89,
+      "comparison": 6.94
      },
      {
       "maxLvr": 90,
-      "rate": 6.64,
-      "comparison": 6.69
+      "rate": 6.89,
+      "comparison": 6.94
      },
      {
       "maxLvr": 95,
-      "rate": 6.64,
-      "comparison": 6.69
+      "rate": 6.89,
+      "comparison": 6.94
      }
     ],
     "maxLvr": 95
@@ -5910,33 +5857,27 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      },
      {
       "maxLvr": 70,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      },
      {
       "maxLvr": 80,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      },
      {
       "maxLvr": 85,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      },
      {
       "maxLvr": 90,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      },
      {
       "maxLvr": 95,
-      "rate": 6.17,
-      "comparison": 6.24
+      "rate": 6.42
      }
     ],
     "maxLvr": null
@@ -5945,33 +5886,27 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      },
      {
       "maxLvr": 70,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      },
      {
       "maxLvr": 80,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      },
      {
       "maxLvr": 85,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      },
      {
       "maxLvr": 90,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      },
      {
       "maxLvr": 95,
-      "rate": 7.29,
-      "comparison": 7.36
+      "rate": 7.54
      }
     ],
     "maxLvr": null
@@ -6061,33 +5996,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      },
      {
       "maxLvr": 70,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      },
      {
       "maxLvr": 80,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      },
      {
       "maxLvr": 85,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      },
      {
       "maxLvr": 90,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      },
      {
       "maxLvr": 95,
-      "rate": 6.14,
-      "comparison": 6.24
+      "rate": 6.39,
+      "comparison": 6.49
      }
     ],
     "maxLvr": null
@@ -6096,33 +6031,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      },
      {
       "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      },
      {
       "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      },
      {
       "maxLvr": 85,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      },
      {
       "maxLvr": 90,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      },
      {
       "maxLvr": 95,
-      "rate": 6.49,
-      "comparison": 6.59
+      "rate": 6.74,
+      "comparison": 6.84
      }
     ],
     "maxLvr": null
@@ -6378,23 +6313,23 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.14
+      "rate": 6.39
      },
      {
       "maxLvr": 70,
-      "rate": 6.14
+      "rate": 6.39
      },
      {
       "maxLvr": 80,
-      "rate": 6.14
+      "rate": 6.39
      },
      {
       "maxLvr": 85,
-      "rate": 6.44
+      "rate": 6.69
      },
      {
       "maxLvr": 90,
-      "rate": 6.44
+      "rate": 6.69
      }
     ],
     "maxLvr": 90
@@ -6403,23 +6338,23 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.29
+      "rate": 6.54
      },
      {
       "maxLvr": 70,
-      "rate": 6.29
+      "rate": 6.54
      },
      {
       "maxLvr": 80,
-      "rate": 6.29
+      "rate": 6.54
      },
      {
       "maxLvr": 85,
-      "rate": 6.59
+      "rate": 6.84
      },
      {
       "maxLvr": 90,
-      "rate": 6.59
+      "rate": 6.84
      }
     ],
     "maxLvr": 90
@@ -6670,18 +6605,15 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.19,
-      "comparison": 6.28
+      "rate": 6.29
      },
      {
       "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.28
+      "rate": 6.29
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.28
+      "rate": 6.29
      },
      {
       "maxLvr": 85,
