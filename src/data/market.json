@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-22T19:22:38.181Z",
+ "fetchedAt": "2026-11-29T19:22:40.745Z",
  "source": "https://api.cdr.gov.au/cdr-register/v1/banking/data-holders/brands/summary",
  "lenders": [
   {
@@ -479,7 +479,7 @@
      {
       "maxLvr": 60,
       "rate": 6.44,
-      "comparison": 6.5
+      "comparison": 6.74
      },
      {
       "maxLvr": 70,
@@ -707,33 +707,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.72
+      "rate": 6.59,
+      "comparison": 6.97
      },
      {
       "maxLvr": 70,
-      "rate": 6.39,
-      "comparison": 6.77
+      "rate": 6.64,
+      "comparison": 6.69
      },
      {
       "maxLvr": 80,
-      "rate": 6.44,
-      "comparison": 6.82
+      "rate": 6.69,
+      "comparison": 7.07
      },
      {
       "maxLvr": 85,
-      "rate": 7.28,
-      "comparison": 7.65
+      "rate": 7.53,
+      "comparison": 7.9
      },
      {
       "maxLvr": 90,
-      "rate": 7.28,
-      "comparison": 7.65
+      "rate": 7.53,
+      "comparison": 7.9
      },
      {
       "maxLvr": 95,
-      "rate": 7.78,
-      "comparison": 8.15
+      "rate": 8.03,
+      "comparison": 8.39
      }
     ],
     "maxLvr": 95
@@ -742,28 +742,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.87
+      "rate": 6.74,
+      "comparison": 7.12
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.92
+      "rate": 6.79,
+      "comparison": 7.17
      },
      {
       "maxLvr": 80,
-      "rate": 6.59,
-      "comparison": 6.97
+      "rate": 6.84,
+      "comparison": 7.22
      },
      {
       "maxLvr": 85,
-      "rate": 7.68,
-      "comparison": 8.05
+      "rate": 7.93,
+      "comparison": 8.29
      },
      {
       "maxLvr": 90,
-      "rate": 7.68,
-      "comparison": 8.05
+      "rate": 7.93,
+      "comparison": 8.29
      }
     ],
     "maxLvr": 95
@@ -1248,7 +1248,7 @@
   {
    "brand": "BankVic",
    "kind": "Customer-owned",
-   "products": 29,
+   "products": 35,
    "owner": {
     "tiers": [
      {
@@ -1696,18 +1696,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.55,
-      "comparison": 6.58
+      "rate": 6.39,
+      "comparison": 6.65
      },
      {
       "maxLvr": 70,
-      "rate": 6.55,
-      "comparison": 6.58
+      "rate": 6.39,
+      "comparison": 6.65
      },
      {
       "maxLvr": 80,
-      "rate": 6.6,
-      "comparison": 6.63
+      "rate": 6.44,
+      "comparison": 6.7
      },
      {
       "maxLvr": 85,
@@ -1731,18 +1731,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.75,
-      "comparison": 6.84
+      "rate": 6.59,
+      "comparison": 6.85
      },
      {
       "maxLvr": 70,
-      "rate": 6.75,
-      "comparison": 6.84
+      "rate": 6.59,
+      "comparison": 6.85
      },
      {
       "maxLvr": 80,
-      "rate": 6.8,
-      "comparison": 6.89
+      "rate": 6.64,
+      "comparison": 6.9
      },
      {
       "maxLvr": 85,
@@ -2097,18 +2097,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.49,
+      "comparison": 6.55
      },
      {
       "maxLvr": 70,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.49,
+      "comparison": 6.55
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.4
+      "rate": 6.49,
+      "comparison": 6.55
      }
     ],
     "maxLvr": 90
@@ -2117,18 +2117,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 7.46,
-      "comparison": 7.52
+      "rate": 7.59,
+      "comparison": 7.65
      },
      {
       "maxLvr": 70,
-      "rate": 7.46,
-      "comparison": 7.52
+      "rate": 7.59,
+      "comparison": 7.65
      },
      {
       "maxLvr": 80,
-      "rate": 7.46,
-      "comparison": 7.52
+      "rate": 7.59,
+      "comparison": 7.65
      }
     ],
     "maxLvr": 90
@@ -4167,7 +4167,7 @@
   {
    "brand": "MoveBank",
    "kind": "Customer-owned",
-   "products": 2,
+   "products": 8,
    "owner": {
     "tiers": [
      {
@@ -4233,7 +4233,12 @@
     ],
     "maxLvr": 95
    },
-   "residency": null,
+   "residency": {
+    "citizen": true,
+    "permanent_resident": true,
+    "nz_citizen": false,
+    "temporary_visa": false
+   },
    "minAge": 18,
    "source": "https://od1.cdr.digital.move.bank/api"
   },
@@ -5281,89 +5286,6 @@
    "source": "https://public-data.cdr.regaustbank.io"
   },
   {
-   "brand": "Royal Automobile Club of Queensland (RACQ)",
-   "kind": "Customer-owned",
-   "products": 18,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.39,
-      "comparison": 6.39
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.49
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.54,
-      "comparison": 6.54
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.69,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.69,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 95,
-      "rate": 6.89,
-      "comparison": 6.89
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.59,
-      "comparison": 6.59
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.69,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.74,
-      "comparison": 6.74
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.89,
-      "comparison": 6.89
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.89,
-      "comparison": 6.89
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.09,
-      "comparison": 7.09
-     }
-    ],
-    "maxLvr": 95
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": false,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://cdrbank.racq.com.au"
-  },
-  {
    "brand": "Southern Cross Credit Union",
    "kind": "Customer-owned",
    "products": 4,
@@ -5620,27 +5542,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      },
      {
       "maxLvr": 70,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      },
      {
       "maxLvr": 80,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      },
      {
       "maxLvr": 85,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      },
      {
       "maxLvr": 90,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      },
      {
       "maxLvr": 95,
-      "rate": 6.1
+      "rate": 6.35,
+      "comparison": 6.35
      }
     ],
     "maxLvr": null
@@ -5649,27 +5577,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      },
      {
       "maxLvr": 70,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      },
      {
       "maxLvr": 80,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      },
      {
       "maxLvr": 85,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      },
      {
       "maxLvr": 90,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      },
      {
       "maxLvr": 95,
-      "rate": 6.4
+      "rate": 6.65,
+      "comparison": 6.65
      }
     ],
     "maxLvr": null
@@ -5857,27 +5791,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      },
      {
       "maxLvr": 70,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      },
      {
       "maxLvr": 80,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      },
      {
       "maxLvr": 85,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      },
      {
       "maxLvr": 90,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      },
      {
       "maxLvr": 95,
-      "rate": 6.42
+      "rate": 6.42,
+      "comparison": 6.49
      }
     ],
     "maxLvr": null
@@ -5886,27 +5826,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      },
      {
       "maxLvr": 70,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      },
      {
       "maxLvr": 80,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      },
      {
       "maxLvr": 85,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      },
      {
       "maxLvr": 90,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      },
      {
       "maxLvr": 95,
-      "rate": 7.54
+      "rate": 7.54,
+      "comparison": 7.61
      }
     ],
     "maxLvr": null
@@ -6072,7 +6018,7 @@
    "source": "https://banking.transportmutual.com.au/OpenBanking"
   },
   {
-   "brand": "UBank",
+   "brand": "Ubank",
    "kind": "Online lender",
    "products": 11,
    "owner": {
