@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-06T19:22:23.696Z",
+ "fetchedAt": "2026-12-13T19:23:06.685Z",
  "source": "https://api.cdr.gov.au/cdr-register/v1/banking/data-holders/brands/summary",
  "lenders": [
   {
@@ -78,7 +78,7 @@
   {
    "brand": "AMP - My AMP",
    "kind": "Other bank",
-   "products": 6,
+   "products": 7,
    "owner": {
     "tiers": [
      {
@@ -704,66 +704,25 @@
    "kind": "Customer-owned",
    "products": 40,
    "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.59,
-      "comparison": 6.97
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.64,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.69,
-      "comparison": 7.07
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.53,
-      "comparison": 7.9
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.53,
-      "comparison": 7.9
-     },
-     {
-      "maxLvr": 95,
-      "rate": 8.03,
-      "comparison": 8.39
-     }
-    ],
-    "maxLvr": 95
+    "tiers": [],
+    "maxLvr": null
    },
    "investment": {
     "tiers": [
      {
       "maxLvr": 60,
+      "rate": 6.69,
+      "comparison": 7.07
+     },
+     {
+      "maxLvr": 70,
       "rate": 6.74,
       "comparison": 7.12
      },
      {
-      "maxLvr": 70,
+      "maxLvr": 80,
       "rate": 6.79,
       "comparison": 7.17
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.84,
-      "comparison": 7.22
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.93,
-      "comparison": 8.29
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.93,
-      "comparison": 8.29
      }
     ],
     "maxLvr": 95
@@ -1596,12 +1555,12 @@
      {
       "maxLvr": 85,
       "rate": 6.88,
-      "comparison": 7.06
+      "comparison": 7.08
      },
      {
       "maxLvr": 90,
       "rate": 6.88,
-      "comparison": 7.06
+      "comparison": 7.08
      }
     ],
     "maxLvr": 95
@@ -1982,27 +1941,27 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.69
+      "rate": 6.94
      },
      {
       "maxLvr": 70,
-      "rate": 6.69
+      "rate": 6.94
      },
      {
       "maxLvr": 80,
-      "rate": 6.69
+      "rate": 6.94
      },
      {
       "maxLvr": 85,
-      "rate": 6.69
+      "rate": 6.94
      },
      {
       "maxLvr": 90,
-      "rate": 6.69
+      "rate": 6.94
      },
      {
       "maxLvr": 95,
-      "rate": 6.69
+      "rate": 6.94
      }
     ],
     "maxLvr": null
@@ -2010,137 +1969,6 @@
    "residency": null,
    "minAge": 18,
    "source": "https://openbanking.cairnsbank.com.au/OpenBanking"
-  },
-  {
-   "brand": "Central Murray Bank",
-   "kind": "Customer-owned",
-   "products": 17,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.55
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.59,
-      "comparison": 6.65
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.74,
-      "comparison": 6.8
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.99,
-      "comparison": 8.06
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.99,
-      "comparison": 8.06
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.99,
-      "comparison": 8.06
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 7.99,
-      "comparison": 8.06
-     },
-     {
-      "maxLvr": 70,
-      "rate": 7.99,
-      "comparison": 8.06
-     },
-     {
-      "maxLvr": 80,
-      "rate": 7.99,
-      "comparison": 8.06
-     },
-     {
-      "maxLvr": 85,
-      "rate": 8.49,
-      "comparison": 8.56
-     },
-     {
-      "maxLvr": 90,
-      "rate": 8.49,
-      "comparison": 8.56
-     },
-     {
-      "maxLvr": 95,
-      "rate": 8.49,
-      "comparison": 8.56
-     }
-    ],
-    "maxLvr": 95
-   },
-   "residency": null,
-   "minAge": 18,
-   "source": "https://secure.centralmurray.bank/openbanking"
-  },
-  {
-   "brand": "Central West CUL",
-   "kind": "Customer-owned",
-   "products": 9,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.55
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.49,
-      "comparison": 6.55
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.49,
-      "comparison": 6.55
-     }
-    ],
-    "maxLvr": 90
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 7.59,
-      "comparison": 7.65
-     },
-     {
-      "maxLvr": 70,
-      "rate": 7.59,
-      "comparison": 7.65
-     },
-     {
-      "maxLvr": 80,
-      "rate": 7.59,
-      "comparison": 7.65
-     }
-    ],
-    "maxLvr": 90
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": false,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://ib.cwcu.com.au/openbanking"
   },
   {
    "brand": "Coastline Bank",
@@ -2249,17 +2077,17 @@
      {
       "maxLvr": 85,
       "rate": 7.29,
-      "comparison": 7.66
+      "comparison": 7.43
      },
      {
       "maxLvr": 90,
       "rate": 7.29,
-      "comparison": 7.66
+      "comparison": 7.43
      },
      {
       "maxLvr": 95,
       "rate": 8.24,
-      "comparison": 8.6
+      "comparison": 8.38
      }
     ],
     "maxLvr": 95
@@ -2284,17 +2112,17 @@
      {
       "maxLvr": 85,
       "rate": 7.54,
-      "comparison": 7.9
+      "comparison": 7.68
      },
      {
       "maxLvr": 90,
       "rate": 7.54,
-      "comparison": 7.9
+      "comparison": 7.68
      },
      {
       "maxLvr": 95,
       "rate": 8.34,
-      "comparison": 8.7
+      "comparison": 8.48
      }
     ],
     "maxLvr": 95
@@ -2311,7 +2139,7 @@
   {
    "brand": "CommFCU",
    "kind": "Customer-owned",
-   "products": 38,
+   "products": 40,
    "owner": {
     "tiers": [
      {
@@ -2847,33 +2675,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      },
      {
       "maxLvr": 70,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      },
      {
       "maxLvr": 80,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      },
      {
       "maxLvr": 85,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      },
      {
       "maxLvr": 90,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      },
      {
       "maxLvr": 95,
-      "rate": 6.14,
-      "comparison": 6.41
+      "rate": 6.39,
+      "comparison": 6.66
      }
     ],
     "maxLvr": null
@@ -2882,33 +2710,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 70,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 80,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 85,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 90,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      },
      {
       "maxLvr": 95,
-      "rate": 6.69,
-      "comparison": 6.7
+      "rate": 6.94,
+      "comparison": 6.95
      }
     ],
     "maxLvr": null
@@ -3319,18 +3147,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.34,
-      "comparison": 6.35
+      "rate": 6.39,
+      "comparison": 6.4
      },
      {
       "maxLvr": 70,
-      "rate": 6.34,
-      "comparison": 6.35
+      "rate": 6.39,
+      "comparison": 6.4
      },
      {
       "maxLvr": 80,
-      "rate": 6.34,
-      "comparison": 6.35
+      "rate": 6.39,
+      "comparison": 6.4
      },
      {
       "maxLvr": 85,
@@ -3714,18 +3542,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.57
+      "rate": 6.49,
+      "comparison": 6.52
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.57
+      "rate": 6.49,
+      "comparison": 6.52
      },
      {
       "maxLvr": 80,
-      "rate": 6.59,
-      "comparison": 6.62
+      "rate": 6.54,
+      "comparison": 6.57
      },
      {
       "maxLvr": 85,
@@ -3749,8 +3577,8 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.64,
-      "comparison": 6.67
+      "rate": 6.59,
+      "comparison": 6.62
      },
      {
       "maxLvr": 70,
@@ -3764,13 +3592,13 @@
      },
      {
       "maxLvr": 85,
-      "rate": 6.99,
-      "comparison": 7.02
+      "rate": 6.94,
+      "comparison": 6.97
      },
      {
       "maxLvr": 90,
-      "rate": 6.99,
-      "comparison": 7.02
+      "rate": 6.94,
+      "comparison": 6.97
      }
     ],
     "maxLvr": 95
@@ -4315,89 +4143,6 @@
    "source": "https://public.cdr.mystate.com.au"
   },
   {
-   "brand": "NATIONAL AUSTRALIA BANK",
-   "kind": "Major bank",
-   "products": 4,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.67
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.67
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.54,
-      "comparison": 6.67
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.54,
-      "comparison": 6.67
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.54,
-      "comparison": 6.67
-     },
-     {
-      "maxLvr": 95,
-      "rate": 6.54,
-      "comparison": 6.67
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.7,
-      "comparison": 6.83
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.7,
-      "comparison": 6.83
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.8,
-      "comparison": 6.93
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.46,
-      "comparison": 7.46
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.46,
-      "comparison": 7.46
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.46,
-      "comparison": 7.46
-     }
-    ],
-    "maxLvr": 95
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": true,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://openbank.api.nab.com.au"
-  },
-  {
    "brand": "Newcastle Permanent",
    "kind": "Customer-owned",
    "products": 16,
@@ -4488,28 +4233,28 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      },
      {
       "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      },
      {
       "maxLvr": 85,
       "rate": 6.94,
-      "comparison": 7.28
+      "comparison": 7.29
      },
      {
       "maxLvr": 90,
       "rate": 6.94,
-      "comparison": 7.28
+      "comparison": 7.29
      }
     ],
     "maxLvr": 95
@@ -4518,18 +4263,18 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      },
      {
       "maxLvr": 70,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      },
      {
       "maxLvr": 80,
-      "rate": 6.19,
-      "comparison": 6.23
+      "rate": 6.39,
+      "comparison": 6.43
      }
     ],
     "maxLvr": 95
@@ -4615,81 +4360,6 @@
    "residency": null,
    "minAge": 18,
    "source": "https://api.nrma.app.bendigobank.com.au"
-  },
-  {
-   "brand": "ORANGE CREDIT UNION LTD",
-   "kind": "Customer-owned",
-   "products": 14,
-   "owner": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.54,
-      "comparison": 6.59
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.64,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.64,
-      "comparison": 6.69
-     },
-     {
-      "maxLvr": 85,
-      "rate": 6.79
-     },
-     {
-      "maxLvr": 90,
-      "rate": 6.79
-     },
-     {
-      "maxLvr": 95,
-      "rate": 6.79
-     }
-    ],
-    "maxLvr": 95
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 7.04,
-      "comparison": 7.09
-     },
-     {
-      "maxLvr": 70,
-      "rate": 7.04
-     },
-     {
-      "maxLvr": 80,
-      "rate": 7.04
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.04
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.04
-     },
-     {
-      "maxLvr": 95,
-      "rate": 7.04
-     }
-    ],
-    "maxLvr": 95
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": false,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://online.orangecu.com.au/openbanking"
   },
   {
    "brand": "P&N Bank",
@@ -4989,120 +4659,78 @@
    "source": "https://api.qantas.app.bendigobank.com.au"
   },
   {
-   "brand": "QBANK",
+   "brand": "Qudos Bank",
    "kind": "Customer-owned",
    "products": 7,
    "owner": {
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.49,
-      "comparison": 6.51
+      "rate": 6.19,
+      "comparison": 6.19
      },
      {
       "maxLvr": 70,
-      "rate": 6.54,
-      "comparison": 6.56
+      "rate": 6.19,
+      "comparison": 6.19
      },
      {
       "maxLvr": 80,
-      "rate": 6.59,
-      "comparison": 6.61
+      "rate": 6.29,
+      "comparison": 6.29
      },
      {
       "maxLvr": 85,
       "rate": 6.59,
-      "comparison": 6.61
+      "comparison": 6.59
      },
      {
       "maxLvr": 90,
       "rate": 6.59,
-      "comparison": 6.61
+      "comparison": 6.59
      },
      {
       "maxLvr": 95,
-      "rate": 6.59,
-      "comparison": 6.61
+      "rate": 7.49,
+      "comparison": 7.54
      }
     ],
     "maxLvr": 95
    },
    "investment": {
-    "tiers": [],
-    "maxLvr": null
-   },
-   "residency": {
-    "citizen": true,
-    "permanent_resident": true,
-    "nz_citizen": false,
-    "temporary_visa": false
-   },
-   "minAge": 18,
-   "source": "https://banking.qbank.com.au/openbanking"
-  },
-  {
-   "brand": "Qudos Bank",
-   "kind": "Customer-owned",
-   "products": 3,
-   "owner": {
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.63,
-      "comparison": 6.63
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 70,
-      "rate": 6.63,
-      "comparison": 6.63
+      "rate": 6.39,
+      "comparison": 6.39
      },
      {
       "maxLvr": 80,
-      "rate": 6.64,
-      "comparison": 6.64
+      "rate": 6.49,
+      "comparison": 6.49
      },
      {
       "maxLvr": 85,
       "rate": 6.89,
-      "comparison": 7.07
+      "comparison": 6.89
      },
      {
       "maxLvr": 90,
       "rate": 6.89,
-      "comparison": 7.07
+      "comparison": 6.89
+     },
+     {
+      "maxLvr": 95,
+      "rate": 7.69,
+      "comparison": 7.74
      }
     ],
-    "maxLvr": 90
-   },
-   "investment": {
-    "tiers": [
-     {
-      "maxLvr": 60,
-      "rate": 6.79,
-      "comparison": 6.97
-     },
-     {
-      "maxLvr": 70,
-      "rate": 6.79,
-      "comparison": 6.97
-     },
-     {
-      "maxLvr": 80,
-      "rate": 6.84,
-      "comparison": 6.84
-     },
-     {
-      "maxLvr": 85,
-      "rate": 7.19,
-      "comparison": 7.37
-     },
-     {
-      "maxLvr": 90,
-      "rate": 7.19,
-      "comparison": 7.37
-     }
-    ],
-    "maxLvr": 90
+    "maxLvr": 95
    },
    "residency": {
     "citizen": true,
@@ -5282,33 +4910,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.18,
-      "comparison": 6.53
+      "rate": 6.43,
+      "comparison": 6.77
      },
      {
       "maxLvr": 70,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.53,
+      "comparison": 6.87
      },
      {
       "maxLvr": 80,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.53,
+      "comparison": 6.87
      },
      {
       "maxLvr": 85,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.53,
+      "comparison": 6.87
      },
      {
       "maxLvr": 90,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.53,
+      "comparison": 6.87
      },
      {
       "maxLvr": 95,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.53,
+      "comparison": 6.87
      }
     ],
     "maxLvr": 95
@@ -5317,33 +4945,33 @@
     "tiers": [
      {
       "maxLvr": 60,
-      "rate": 6.38,
-      "comparison": 6.72
+      "rate": 6.63,
+      "comparison": 6.97
      },
      {
       "maxLvr": 70,
-      "rate": 6.58,
-      "comparison": 6.92
+      "rate": 6.73,
+      "comparison": 7.07
      },
      {
       "maxLvr": 80,
-      "rate": 6.58,
-      "comparison": 6.92
+      "rate": 6.73,
+      "comparison": 7.07
      },
      {
       "maxLvr": 85,
-      "rate": 6.58,
-      "comparison": 6.92
+      "rate": 6.73,
+      "comparison": 7.07
      },
      {
       "maxLvr": 90,
-      "rate": 6.58,
-      "comparison": 6.92
+      "rate": 6.73,
+      "comparison": 7.07
      },
      {
       "maxLvr": 95,
-      "rate": 6.58,
-      "comparison": 6.92
+      "rate": 6.73,
+      "comparison": 7.07
      }
     ],
     "maxLvr": 95
